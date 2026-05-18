@@ -1,0 +1,50 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ───────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── NinjaDetect runtime data ──────────────────────────────────
+# Exported reports (may contain customer log data)
+reports/
+
+# Uploaded log files (temp files — may contain sensitive traffic data)
+/tmp/
+*_uploads/
+
+# Tor exit cache (auto-refreshed at runtime)
+.ninjadetect/
+
+# ── Test artifacts ────────────────────────────────────────────
+tests/samples/
+tests/__pycache__/
+
+# ── OS / editor ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# ── Secrets / config overrides ───────────────────────────────
+*.env
+.env.*
+my-config.yaml
+whitelist.yaml
+config.yaml
